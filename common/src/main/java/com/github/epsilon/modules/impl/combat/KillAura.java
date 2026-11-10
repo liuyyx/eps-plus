@@ -31,7 +31,6 @@ import com.github.epsilon.utils.timer.TimerUtils;
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.multiplayer.ClientPacketListener;
 import net.minecraft.client.multiplayer.PlayerInfo;
-import net.minecraft.network.protocol.game.ServerboundMovePlayerPacket;
 import net.minecraft.network.protocol.game.ServerboundSwingPacket;
 import net.minecraft.util.Mth;
 import net.minecraft.world.InteractionHand;
@@ -387,7 +386,6 @@ public class KillAura extends Module {
             // 只打本刻目标列表内的实体：TargetManager 已过滤假人/队友/护甲架/类型。
             if (!isAttackable(entity)) return;
 
-            syncServerRotationBeforeAttack();
             mc.gameMode.attack(mc.player, entity);
 
             if (espMode.is(ESPMode.Deobf)) DeobfESP.markHit(entity);
@@ -400,23 +398,15 @@ public class KillAura extends Module {
         }
     }
 
-    private int lastRotationSyncTick = -1;
-
     /**
-     * 攻击包在 PlayerTickEvent.Pre 里发出，早于本刻的 sendPosition：
-     * 服务端此刻看到的仍是上一刻的旋转，会判「攻击时未看向目标」（Vulcan/Matrix BadPackets）。
-     * 出刀前补发一次本刻托管角的 Rot 包（Scaffold 放置路径同此做法），同刻只补一次。
+     * 攻击包必须保持原版顺序：本刻先发 {@code ServerboundAttackPacket}，再由
+     * {@code LocalPlayer.tick} 末尾的 {@code sendPosition} 发 flying 包。
+     *
+     * <p><b>绝不能在攻击前补发 {@code ServerboundMovePlayerPacket.Rot}</b>：
+     * Grim 的 packet-order {@code Post} 检查把「flying 之后紧跟 interact entity」
+     * 判为坏包并取消攻击包，表现是连续「服务器吞刀」。攻击时的服务端视角由上一刻
+     * 的 flying 提供 —— 与 vanilla 客户端一致，反作弊允许这一 tick 的延迟。</p>
      */
-    private void syncServerRotationBeforeAttack() {
-        if (!RotationManager.INSTANCE.isActive() || mc.getConnection() == null || mc.player == null) return;
-        if (lastRotationSyncTick == mc.player.tickCount) return;
-        Rot2f rotation = RotationManager.INSTANCE.getRotation();
-        float yaw = rotation.getYaw();
-        float pitch = Mth.clamp(rotation.getPitch(), -90.0f, 90.0f);
-        if (!Float.isFinite(yaw) || !Float.isFinite(pitch)) return;
-        mc.getConnection().send(new ServerboundMovePlayerPacket.Rot(yaw, pitch, mc.player.onGround(), mc.player.horizontalCollision));
-        lastRotationSyncTick = mc.player.tickCount;
-    }
 
     @EventHandler
     private void onRender3D(Render3DEvent event) {
