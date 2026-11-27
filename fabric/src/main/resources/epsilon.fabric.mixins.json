@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.github.epsilon.fabric.mixins",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "iris.MixinIrisHandRenderer",
+    "sodium.MixinSodiumAbstractBlockRenderContext",
+    "MixinMinecraftFabric"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

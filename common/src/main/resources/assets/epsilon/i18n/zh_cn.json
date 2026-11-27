@@ -1,0 +1,3078 @@
+{
+  "epsilon": {
+    "_value": "Epsilon",
+    "categories": {
+      "combat": "战斗",
+      "player": "玩家",
+      "movement": "移动",
+      "render": "渲染"
+    },
+    "keybind": {
+      "none": "无",
+      "toggle": "切换",
+      "hold": "长按"
+    },
+    "module": {
+      "visible": "可见",
+      "hidden": "隐藏",
+      "state": {
+        "prefix": "",
+        "enabled": "开启",
+        "disabled": "关闭"
+      }
+    },
+    "gui": {
+      "search": "搜索 ...",
+      "clientsettings": "客户端设置",
+      "no_module": "无模块",
+      "modules": "模块",
+      "mainmenu": {
+        "singleplayer": "单人游戏",
+        "multiplayer": "多人游戏",
+        "options": "选项",
+        "quit": "退出游戏",
+        "accounts": "账号",
+        "reisa_greeting": "嗨，老师！玲纱前来报到！",
+        "reisa_farewell": "再见，老师！玲纱先行告退！"
+      },
+      "accounts": {
+        "title": "账号管理",
+        "empty": {
+          "_value": "还没有账号",
+          "hint": "从下方选择一种方式添加账号"
+        },
+        "current": "当前",
+        "login": "登录",
+        "delete": {
+          "confirm": "确认删除？"
+        },
+        "cancel": "取消",
+        "add": {
+          "_value": "添加",
+          "cracked": "离线",
+          "altening": "Altening",
+          "session": "会话",
+          "microsoft": "微软"
+        },
+        "name": {
+          "placeholder": "玩家名称"
+        },
+        "token": {
+          "placeholder": "令牌"
+        },
+        "waiting": {
+          "microsoft": "正在等待浏览器中的微软登录..."
+        },
+        "microsoft": {
+          "error": "微软登录失败，请重试。"
+        },
+        "search": {
+          "placeholder": "搜索账号",
+          "empty": "没有匹配的账号"
+        },
+        "sort": {
+          "added": "添加顺序",
+          "name": "名称",
+          "type": "类型"
+        }
+      },
+      "tab": {
+        "general": "常规",
+        "friend": "好友",
+        "config": "配置"
+      },
+      "no_settings": "无可用设置",
+      "friend": {
+        "empty": "未添加好友",
+        "input": {
+          "placeholder": "输入好友名称"
+        }
+      },
+      "config": {
+        "input": {
+          "placeholder": "输入配置名称"
+        },
+        "current": "当前",
+        "switch_hint": "点击切换",
+        "empty": "未找到配置",
+        "action": {
+          "saveas": "另存为",
+          "reload": "重新加载",
+          "export": "导出",
+          "import": "导入",
+          "new": "新建",
+          "open_folder": "打开文件夹"
+        },
+        "delete": {
+          "confirm": {
+            "title": "删除配置",
+            "message": "确定要删除此配置吗？",
+            "confirm": "删除",
+            "cancel": "取消"
+          }
+        },
+        "error": {
+          "title": "错误",
+          "ok": "确定",
+          "save": "保存配置失败",
+          "reload": "重新加载配置失败",
+          "export": "导出配置失败",
+          "import": "导入配置失败",
+          "open_folder": "打开配置文件夹失败",
+          "switch": "切换配置失败",
+          "delete": "删除配置失败",
+          "delete_last": "无法删除最后一个配置"
+        },
+        "export": {
+          "success": {
+            "title": "导出成功",
+            "message": "配置导出成功"
+          }
+        }
+      },
+      "dropdown": {
+        "collapse_all": "全部关闭",
+        "status": {
+          "saved": "已保存",
+          "reloaded": "已重新加载",
+          "exported": "已导出",
+          "imported": "已导入",
+          "deleted": "已删除",
+          "switched": "已切换",
+          "created": "已创建"
+        },
+        "hint": {
+          "search": "Ctrl + F 打开搜索",
+          "panels": "点击分类展开面板",
+          "drag": "拖动标题移动面板"
+        }
+      },
+      "inspector": {
+        "_value": "检查器",
+        "select": "选择一个元素"
+      },
+      "list": {
+        "entries": " 个条目",
+        "blocks": " 个方块",
+        "items": " 个物品",
+        "entities": " 个实体",
+        "sounds": " 个音效",
+        "enchantments": " 个附魔",
+        "selected": " 已选",
+        "type_to_add": "按enter键以添加...",
+        "search": "搜索...",
+        "all": "全部",
+        "available": "可用",
+        "selected_header": "已选"
+      },
+      "resource": {
+        "video": "主菜单视频",
+        "light_trails": "主菜单背景光效",
+        "reisa": "玲纱立绘",
+        "ffmpeg": "FFmpeg 运行库",
+        "title": "资源下载",
+        "status": {
+          "ready": "已就绪",
+          "missing": "未下载",
+          "downloading": "下载中"
+        },
+        "button": {
+          "download": "下载",
+          "retry": "重试",
+          "cancel": "取消",
+          "close": "关闭",
+          "done": "完成",
+          "background": "后台继续",
+          "stop": "停止下载"
+        },
+        "hint": "资源在首次使用时下载到 ~/.epsilon/assets，下载地址可在「客户端设置 - 资源」中修改。",
+        "downloading": "正在下载",
+        "failed": {
+          "_value": "下载失败：%s",
+          "title": "下载失败"
+        },
+        "success": {
+          "title": "资源已就绪",
+          "message": "所需资源已全部下载完成。"
+        },
+        "clear": {
+          "title": "清除资源缓存",
+          "message": "要删除 ~/.epsilon/assets 下已下载的全部资源吗？",
+          "yes": "清除",
+          "no": "取消"
+        },
+        "cleared": {
+          "title": "资源缓存已清除",
+          "message": "资源会在下次使用时重新下载。"
+        },
+        "open_folder_failed": "无法打开资源目录"
+      },
+      "platform": {
+        "badge": "不支持",
+        "title": "不支持",
+        "feature": "功能：%s",
+        "requirement": "仅支持 %s",
+        "current": "当前平台：%s",
+        "hint": "该功能在当前平台上不可用。",
+        "confirm": "知道了"
+      }
+    },
+    "modules": {
+      "elytra fly": {
+        "_value": "鞘翅飞行",
+        "pitch40_takeoff_complete": "Pitch40 起飞完成",
+        "pitch40_too_close_to_lower_bounds": "玩家必须至少高于下界高度 40 格！",
+        "pitch40_no_usable_elytra": "未找到可用于起飞的鞘翅！",
+        "mode": {
+          "_value": "模式",
+          "control": "控制",
+          "pitch40": "Pitch 40"
+        },
+        "swap mode": {
+          "_value": "切换模式",
+          "silent": "静默",
+          "invswitch": "背包切换"
+        },
+        "armored": "穿甲",
+        "unbreaking": "无限耐久",
+        "unbreaking delay": "无限耐久延迟",
+        "no sprint": "禁止疾跑",
+        "use fireworks": "使用烟花",
+        "boost delay": "加速延迟",
+        "pitch40 lower bounds": "Pitch40 下界高度",
+        "pitch40 rotate speed up": "Pitch40 上仰速度",
+        "pitch40 rotate speed down": "Pitch40 下压速度",
+        "pitch40 packet delay": "Pitch40 发包延迟",
+        "pitch40 auto takeoff": "Pitch40 自动起飞",
+        "pitch40 takeoff target height": "Pitch40 起飞目标高度",
+        "pitch40 auto firework": "Pitch40 起飞烟花",
+        "pitch40 firework cooldown": "Pitch40 烟花冷却"
+      },
+      "elytra grim acc": {
+        "_value": "鞘翅 Grim 加速",
+        "mode": {
+          "_value": "模式",
+          "simulation": "模拟位移",
+          "crashpackets": "崩溃包"
+        },
+        "max accelerate velocity": "最大加速速度",
+        "setback wait": "拉回等待刻数",
+        "fix old version velocity": "修复旧版本速度",
+        "fix kick from lag": "卡区块保护"
+      },
+      "player alarms": {
+        "_value": "玩家警报",
+        "join_alert_text": "{name}{gamemode} 加入了服务器！",
+        "leave_alert_text": "{name} 离开了服务器！",
+        "enter_rd_alert_text": "{name}{gamemode}进入了视野！",
+        "leave_rd_alert_text": "{name}{gamemode}离开了视野！",
+        "gamemode_alert_text": "{name}从{old_gamemode} 切换到了 {new_gamemode}",
+        "gamemode": {
+          "survival": "[生存模式]",
+          "creative": "[创造模式]",
+          "adventure": "[冒险模式]",
+          "spectator": "[旁观模式]"
+        },
+        "unknown_gamemode": "[未知]",
+        "general": "通用",
+        "join": "玩家上线",
+        "leave": "玩家下线",
+        "enter render distance": "进入视野",
+        "leave render distance": "离开视野",
+        "gamemode change": "切换游戏模式",
+        "alert mode": {
+          "_value": "警报模式",
+          "chat": "聊天",
+          "notification": "HUD通知",
+          "both": "聊天和HUD通知"
+        },
+        "show gamemode in chat": "在聊天中显示游戏模式",
+        "names": "监听玩家",
+        "join rings": "声音警报次数",
+        "join ring delay": "声音警报间隔",
+        "join volume": "音量",
+        "join pitch": "音高",
+        "join sound": "音效",
+        "join chat message": "警报",
+        "leave rings": "声音警报次数",
+        "leave ring delay": "声音警报间隔",
+        "leave volume": "音量",
+        "leave pitch": "音高",
+        "leave sound": "音效",
+        "leave chat message": "警报",
+        "enter render distance rings": "声音警报次数",
+        "enter render distance ring delay": "声音警报间隔",
+        "enter render distance volume": "音量",
+        "enter render distance pitch": "音高",
+        "enter render distance sound": "音效",
+        "enter render distance chat message": "警报",
+        "leave render distance rings": "声音警报次数",
+        "leave render distance ring delay": "声音警报间隔",
+        "leave render distance volume": "音量",
+        "leave render distance pitch": "音高",
+        "leave render distance sound": "音效",
+        "leave render distance chat message": "警报",
+        "gamemode rings": "声音警报次数",
+        "gamemode ring delay": "声音警报间隔",
+        "gamemode volume": "音量",
+        "gamemode pitch": "音高",
+        "gamemode sound": "音效",
+        "gamemode chat message": "警报"
+      },
+      "client setting": {
+        "_value": "客户端设置",
+        "general": "常规",
+        "teams": {
+          "_value": "队伍",
+          "none": "无",
+          "color": "颜色",
+          "scoreboard": "计分板"
+        },
+        "anti cheat": "反作弊",
+        "appearance": {
+          "_value": "外观",
+          "uzawa reisa": "宇泽玲纱"
+        },
+        "resources": "资源",
+        "notification": "通知",
+        "via general": "Via 通用",
+        "via bedrock": "Via Bedrock",
+        "via debug": "Via 调试",
+        "via visual": "Via 视觉",
+        "open hud editor": "打开 HUD 编辑器",
+        "gui keybind": "GUI 按键绑定",
+        "gui mode": {
+          "_value": "GUI 模式",
+          "dropdown": "瀑布式",
+          "panel": "单窗口式"
+        },
+        "module sort": {
+          "_value": "模块排序",
+          "name": "名称",
+          "enabledfirst": "已启用优先"
+        },
+        "language": {
+          "_value": "语言",
+          "english": "English",
+          "chinese simplified": "简体中文",
+          "custom": "自定义"
+        },
+        "custom language": "自定义语言",
+        "render scale": "界面缩放",
+        "i18n fallback": "无国际化自动生成",
+        "font anti aliasing": "字体抗锯齿",
+        "font": {
+          "_value": "字体",
+          "default": "默认",
+          "custom": "自定义"
+        },
+        "custom font": "自定义字体",
+        "font glyphs per frame": "每帧写入字形数",
+        "replace minecraft font": "替换 Minecraft 字体",
+        "close gui on outside": "点击空白关闭 GUI",
+        "dropdown hints": "瀑布式提示词",
+        "rotation mode": {
+          "_value": "转头模式",
+          "silent": "静默",
+          "snap": "快照"
+        },
+        "modify crosshair": "修改准心",
+        "hide mode": {
+          "_value": "隐藏模式",
+          "none": "关闭",
+          "hide": "隐藏",
+          "vanilla": "原版"
+        },
+        "theme mode": {
+          "_value": "主题模式",
+          "dark": "深色",
+          "light": "浅色"
+        },
+        "theme preset": {
+          "_value": "主题预设",
+          "tonalspot": "色调聚焦",
+          "neutral": "中性色",
+          "vibrant": "鲜明",
+          "expressive": "表现型",
+          "fidelity": "高保真",
+          "content": "内容型",
+          "rainbow": "彩虹",
+          "fruitsalad": "水果沙拉",
+          "monochrome": "单色"
+        },
+        "custom icon": {
+          "_value": "自定义图标",
+          "vanilla": "原版",
+          "minecraft_1_8_9": "Minecraft 1.8.9",
+          "epsilon": "Epsilon",
+          "endfield": "终末地"
+        },
+        "custom title": {
+          "_value": "自定义标题",
+          "vanilla": "原版",
+          "minecraft_1_8_9": "Minecraft 1.8.9",
+          "epsilon": "Epsilon",
+          "endfield": "终末地"
+        },
+        "use mainmenu": "自定义主菜单",
+        "mainmenu style": {
+          "_value": "主菜单风格",
+          "columbina": "哥伦比娅",
+          "classic": "经典"
+        },
+        "mainmenu background": {
+          "_value": "主菜单背景",
+          "sea_level": "海平面",
+          "clouds": "云海",
+          "alien_terrain": "异星荒原",
+          "inferno": "烈焰烟云",
+          "planet": "行星",
+          "black_hole": "黑洞",
+          "minecraft": "Minecraft"
+        },
+        "show welcome screen": "启动时显示欢迎页",
+        "screen background": "屏幕背景",
+        "show reisa in dropdown": "在瀑布式界面显示玲纱",
+        "show reisa on startup": "启动游戏时显示玲纱",
+        "show reisa on shutdown": "关闭游戏时显示玲纱",
+        "reisa volume": "玲纱音量",
+        "resource base url": "资源下载地址",
+        "ffmpeg download url": "FFmpeg 下载地址",
+        "download assets": "下载资源",
+        "clear asset cache": "清除资源缓存",
+        "open asset folder": "打开资源目录",
+        "sound notify": "声音通知",
+        "chat notify": "聊天通知",
+        "animated chat prefix": "聊天前缀动画",
+        "chat prefix color start": "聊天前缀起始颜色",
+        "chat prefix color end": "聊天前缀结束颜色",
+        "chat prefix gradient speed": "聊天前缀渐变速度",
+        "multiplayer screen button orientation": {
+          "_value": "多人游戏屏幕按钮位置",
+          "none": "无",
+          "lefttop": "左上角",
+          "righttop": "右上角",
+          "leftbottom": "左下角",
+          "rightbottom": "右下角"
+        },
+        "add server screen button orientation": {
+          "_value": "添加服务器屏幕按钮位置",
+          "none": "无",
+          "lefttop": "左上角",
+          "righttop": "右上角",
+          "leftbottom": "左下角",
+          "rightbottom": "右下角"
+        },
+        "direct connect screen button orientation": {
+          "_value": "直接连接屏幕按钮位置",
+          "none": "无",
+          "lefttop": "左上角",
+          "righttop": "右上角",
+          "leftbottom": "左下角",
+          "rightbottom": "右下角"
+        },
+        "remove unavailable items from creative tab": {
+          "_value": "过滤创造模式标签页",
+          "vanillaandmodded": "原版和模组",
+          "vanillaonly": "仅原版",
+          "off": "关"
+        },
+        "save selected protocol version": "保存所选协议版本",
+        "show classic loading progress in connect screen": "经典加载进度条",
+        "show advertised server version": "显示连接所用版本和服务器版本",
+        "packet translation error action": {
+          "_value": "数据包错误处理",
+          "kick": "踢出",
+          "cancelandnotify": "取消并通知",
+          "cancel": "取消"
+        },
+        "load skins and skulls in legacy versions": "加载旧版本皮肤和头颅",
+        "emulate inventory actions in alpha versions": "模拟 Alpha 版本物品栏操作",
+        "save scroll position in slot screens": "在槽位屏幕中保存滚动位置",
+        "experimental block connections": "实验性方块连接",
+        "replace bedrock default port": "替换 Bedrock 默认端口",
+        "bedrock experimental features": "Bedrock 实验性功能",
+        "verify session for online mode servers": "验证在线模式服务器的会话",
+        "queue config packets": "排列配置数据包",
+        "print networking errors to logs": "将网络错误打印到日志中",
+        "ignore fabric sync errors": "忽略 Fabric 同步错误",
+        "hide modern jigsaw screen features": "隐藏新式拼图方块屏幕功能",
+        "filter non existing glyphs": "过滤不存在的字形",
+        "remove server description sanitize": {
+          "_value": "移除服务器描述清理",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "do not create packet error crash reports": {
+          "_value": "不创建数据包错误崩溃报告",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "disable sequencing": {
+          "_value": "禁用排序",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "always tick client player": {
+          "_value": "始终执行客户端玩家刻",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "execute inputs synchronously": {
+          "_value": "同步执行输入",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "legacy tab completions": {
+          "_value": "旧版 Tab 补全",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "legacy pane outlines": {
+          "_value": "旧版玻璃板轮廓",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "emulate armor hud": {
+          "_value": "模拟护甲 HUD",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "hide modern command block screen features": {
+          "_value": "隐藏新式命令方块屏幕功能",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "legacy crop outlines": {
+          "_value": "旧版农作物轮廓",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "serverside block and item place sounds": {
+          "_value": "服务端放置音效",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "disable server pinging": {
+          "_value": "禁用服务器 Ping",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "remove bubble pop sound": "去除气泡爆裂声",
+        "hide empty bubble icons": "隐藏空气泡图标",
+        "hide villager profession": "隐藏村民职业",
+        "hide download terrain screen transition effects": {
+          "_value": "隐藏下载地形屏幕过渡效果",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "lock blocking arm rotation": {
+          "_value": "格挡时锁定第三人称手臂旋转",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "change body rotation interpolation": {
+          "_value": "更改身体旋转插值",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "potion enchantment glint": {
+          "_value": "在药水上显示附魔光效",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "disable secure chat warning": {
+          "_value": "禁用安全聊天警告",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "hide signature indicator": {
+          "_value": "隐藏签名指示器",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "replace petrified oak slab": {
+          "_value": "替换石化橡木台阶纹理",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "hide furnace recipe book": {
+          "_value": "隐藏熔炉配方书",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "force unicode font for non ascii languages": {
+          "_value": "强制为非 ASCII 语言使用 Unicode 字体",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "sneak instantly": {
+          "_value": "瞬间潜行",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "sideways backwards walking": {
+          "_value": "侧身后退行走",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "hide crafting recipe book": {
+          "_value": "隐藏合成配方书",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "always render crosshair": {
+          "_value": "始终渲染十字准星",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "swing hand on item use": {
+          "_value": "使用物品时挥动手",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "tilt item positions": {
+          "_value": "倾斜物品位置",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "enable legacy tablist": {
+          "_value": "启用旧版 Tab 列表",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "replace hurt sound with oof sound": {
+          "_value": "将受伤音效替换为 OOF 音效",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "hide modern hud elements": {
+          "_value": "隐藏新式 HUD 元素",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "replace creative inventory": {
+          "_value": "替换创造模式物品栏",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        },
+        "old walking animation": {
+          "_value": "旧版行走动画",
+          "auto": "自动",
+          "enabled": "启用",
+          "disabled": "禁用"
+        }
+      },
+      "aim bot": {
+        "_value": "瞄准辅助",
+        "mode": {
+          "_value": "模式",
+          "aimassist": "瞄准辅助",
+          "bowaim": "弓箭瞄准"
+        },
+        "rotation": {
+          "_value": "旋转模式",
+          "client": "客户端",
+          "silent": "静默"
+        },
+        "aim strength": "瞄准强度",
+        "aim smooth": "瞄准平滑",
+        "aim time": "瞄准时间",
+        "only weapon": "仅武器",
+        "lmb activation": "左键激活",
+        "ignore walls": "无视墙壁",
+        "reaction time": "反应时间",
+        "ignore invis": "无视隐身",
+        "predict ticks": "预测刻数"
+      },
+      "anchor blast": {
+        "_value": "重生锚爆破",
+        "trigger key": "触发按键",
+        "detonate slot": "引爆槽位",
+        "place cps": "放置CPS",
+        "charge cps": "充能CPS"
+      },
+      "anti bot": "反人机",
+      "backtrack": {
+        "_value": "回溯",
+        "min range": "最小距离",
+        "max range": "最大距离",
+        "min delay": "最小延迟",
+        "max delay": "最大延迟",
+        "next backtrack min": "下次回溯最小间隔",
+        "next backtrack max": "下次回溯最大间隔",
+        "tracking buffer": "追踪缓冲",
+        "chance": "触发概率",
+        "pause on hurt time": "受伤时暂停",
+        "hurt time": "受伤时间",
+        "target mode": {
+          "_value": "目标模式",
+          "attack": "攻击",
+          "range": "范围"
+        },
+        "last attack time": "攻击有效时间",
+        "players": "玩家",
+        "mobs": "怪物",
+        "animals": "动物",
+        "villagers": "村民",
+        "ambient": "环境生物",
+        "water": "水生生物",
+        "others": "其他",
+        "invisible": "隐身",
+        "esp": "ESP",
+        "side color": "侧面颜色",
+        "outline color": "轮廓颜色"
+      },
+      "auto clicker": {
+        "_value": "连点器",
+        "button": {
+          "_value": "鼠标按键",
+          "left": "左键",
+          "right": "右键",
+          "both": "左键+右键"
+        },
+        "left min cps": "最小左键CPS",
+        "left max cps": "最大左键CPS",
+        "left jitter": "左键抖动",
+        "right min cps": "最小右键CPS",
+        "right max cps": "最大右键CPS",
+        "right jitter": "右键抖动",
+        "enable burst": "启用连发",
+        "burst chance": "连发几率",
+        "burst duration": "连发持续时间",
+        "burst cps multiplier": "连发CPS倍数",
+        "decay duration": "衰减持续时间",
+        "decay curve": "衰减曲线",
+        "enable double click": "启用双击",
+        "double click chance": "双击几率",
+        "double click delay": "双击延迟",
+        "enable miss": "启用失误",
+        "miss chance": "失误几率"
+      },
+      "auto dtap": {
+        "_value": "自动双击",
+        "swapback": "切换回来"
+      },
+      "auto hit crystal": {
+        "_value": "自动打水晶",
+        "activate key": "激活按键",
+        "check place": "检测放置",
+        "switch delay": "切换延迟",
+        "switch chance": "切换几率",
+        "place delay": "放置延迟",
+        "place chance": "放置几率",
+        "work with totem": "兼容图腾",
+        "work with crystal": "兼容水晶",
+        "work with pickaxe": "兼容镐子",
+        "sword swap": "切剑",
+        "swing hand": "挥手",
+        "render vector": "渲染速度向量",
+        "fade time": "淡出时间",
+        "side color": "侧面颜色",
+        "line color": "线条颜色"
+      },
+      "auto mend": {
+        "_value": "自动修补",
+        "switch mode": {
+          "_value": "切换模式",
+          "normal": "普通",
+          "silent": "静默"
+        },
+        "swing hand": "挥手"
+      },
+      "auto throw": {
+        "_value": "自动投掷",
+        "min range": "最小范围",
+        "max range": "最大范围",
+        "fov": "视野角度",
+        "delay": "延迟",
+        "rotation speed": "旋转速度",
+        "rotation priority": {
+          "_value": "旋转优先级",
+          "lowest": "最低",
+          "low": "低",
+          "medium": "中",
+          "high": "高",
+          "highest": "最高"
+        }
+      },
+      "auto totem": {
+        "_value": "自动图腾",
+        "strict": "严格模式",
+        "health": "生命值",
+        "check gapple": "检查金苹果"
+      },
+      "auto weapon": {
+        "_value": "自动武器",
+        "general": "常规",
+        "swapping": "切换",
+        "sword enchants": "剑附魔",
+        "mace enchants": "重锤附魔",
+        "other enchants": "其他附魔",
+        "weapon": "武器",
+        "pause on eat": "进食时暂停",
+        "mode": {
+          "_value": "模式",
+          "simple": "简单",
+          "smart": "智能"
+        },
+        "target slot": "目标槽位",
+        "swap back": "交换回原槽位",
+        "swap back delay": "交换回原槽位延迟",
+        "smart durability saver": "智能耐久保存",
+        "smart shield breaker": "智能护盾破坏",
+        "sword swapping": "剑附魔交换",
+        "mace swapping": "重锤附魔交换",
+        "other swapping": "其他附魔交换",
+        "fire aspect": "火焰附加交换",
+        "looting": "掠夺交换",
+        "sharpness": "锋利交换",
+        "smite": "亡灵杀手交换",
+        "bane of arthropods": "截肢杀手交换",
+        "sweeping edge": "横扫交换",
+        "regular mace": "重锤交换",
+        "density": "致密交换",
+        "breach": "突刺交换",
+        "wind burst": "风爆交换",
+        "impaling": "刺穿交换",
+        "only on weapon": "仅在武器上交换",
+        "sword": "仅在剑上交换",
+        "axe": "仅在斧头上交换",
+        "pickaxe": "仅在镐上交换",
+        "shovel": "仅在铲子上交换",
+        "hoe": "仅在锄头上交换",
+        "mace": "仅在重锤上交换",
+        "trident": "仅在三叉戟上交换"
+      },
+      "criticals": "刀暴",
+      "crystal aura": {
+        "_value": "水晶光环",
+        "activate key": "激活按键",
+        "place delay": "放置延迟",
+        "break delay": "破坏延迟",
+        "place chance": "放置几率",
+        "break chance": "破坏几率",
+        "stop on kill": "击杀停止",
+        "fake punch": "假打",
+        "click simulation": "模拟点击",
+        "damage tick": "伤害刻数",
+        "anti-weakness": "抗虚弱",
+        "strict air check": "严格空气检查",
+        "particle chance": "粒子几率",
+        "swing hand": "挥手"
+      },
+      "crystal blocker": {
+        "_value": "水晶阻断",
+        "range": "范围",
+        "rotate": {
+          "_value": "转头",
+          "none": "无",
+          "normal": "普通",
+          "silent": "静默"
+        },
+        "switch": {
+          "_value": "切换",
+          "visible": "可见",
+          "silent": "静默"
+        },
+        "delay": "延迟",
+        "swap back delay": "切换回原槽位延迟",
+        "rotation speed": "旋转速度"
+      },
+      "feet trap": {
+        "_value": "围脚",
+        "toggle on move": "移动时关闭",
+        "toggle on jump": "跳跃时关闭",
+        "in air": "空中放置",
+        "pause on eat": "进食时暂停",
+        "place delay": "放置延迟",
+        "extend": "扩展放置",
+        "blocks per tick": "每刻放置数",
+        "rotate": "转头",
+        "rotation speed": "转头速度",
+        "ender chest": "使用末影箱",
+        "inventory swap": "背包切换"
+      },
+      "double anchor": {
+        "_value": "双重重生锚",
+        "trigger key": "触发按键",
+        "detonate slot": "引爆槽位",
+        "place cps": "放置CPS",
+        "charge cps": "充能CPS"
+      },
+      "hover totem": {
+        "_value": "悬空图腾",
+        "delay": "延迟",
+        "random delay": "随机延迟",
+        "hotbar": "快捷栏",
+        "totem slot": "图腾槽位",
+        "auto switch": "自动切换"
+      },
+      "kill aura": {
+        "_value": "杀戮光环",
+        "pause on eat": "进食时暂停",
+        "pause on scaffold": "搭路时暂停",
+        "hit select": "攻击筛选",
+        "mode": {
+          "_value": "模式",
+          "onepointeight": "1.8",
+          "onepointnineplus": "1.9+"
+        },
+        "target mode": {
+          "_value": "目标模式",
+          "single": "单个",
+          "switch": "切换"
+        },
+        "switch delay": "切换延迟",
+        "priority mode": {
+          "_value": "优先级模式",
+          "none": "无",
+          "health": "生命值",
+          "fov": "视野角度",
+          "range": "范围"
+        },
+        "search range": "搜索范围",
+        "aim range": "瞄准范围",
+        "fov": "视野角度",
+        "rotation speed": "旋转速度",
+        "rotation priority": {
+          "_value": "旋转优先级",
+          "lowest": "最低",
+          "low": "低",
+          "medium": "中",
+          "high": "高",
+          "highest": "最高"
+        },
+        "aim mode": {
+          "_value": "瞄准模式",
+          "normal": "普通",
+          "ai": "AI"
+        },
+        "ai model": {
+          "_value": "AI模型",
+          "model21kc11kp": "21KC11KP",
+          "model19kc8kp": "19KC8KP"
+        },
+        "ai yaw multiplier": "AI水平倍率",
+        "ai pitch multiplier": "AI俯仰倍率",
+        "cps": "每秒点击数",
+        "players": "玩家",
+        "mobs": "怪物",
+        "animals": "动物",
+        "villagers": "村民",
+        "ambient": "环境生物",
+        "water": "水生生物",
+        "others": "其他",
+        "invisible": "隐身",
+        "swinghand": "挥手",
+        "esp": "ESP",
+        "esp mode": {
+          "_value": "ESP模式",
+          "capturemark": "捕捉标记",
+          "circle": "圆形",
+          "firefly": "萤火虫",
+          "deobf": "牛人"
+        },
+        "deobf mode": {
+          "_value": "牛人模式",
+          "niuren": "牛人",
+          "mengcha": "梦泪"
+        },
+        "deobf size": "牛人大小",
+        "deobf spins": "入场旋转圈数",
+        "deobf wobble": "滑稽程度",
+        "deobf fly height": "击杀飞行高度",
+        "esp main": "ESP主色",
+        "esp second": "ESP副色",
+        "esp size": "ESP大小",
+        "rot speed": "旋转速度",
+        "wave speed": "波动速度",
+        "side color": "侧面颜色",
+        "line color": "线条颜色",
+        "circle radius": "圆形半径",
+        "circle alpha factor": "圆形透明度系数",
+        "firefly color mode": {
+          "_value": "萤火虫颜色模式",
+          "solid": "纯色",
+          "blend": "混合",
+          "rainbow": "彩虹"
+        },
+        "firefly color": "萤火虫颜色",
+        "firefly color 2": "萤火虫颜色2",
+        "firefly color mix": "萤火虫颜色混合",
+        "firefly color speed": "萤火虫颜色速度",
+        "firefly rainbow speed": "萤火虫彩虹速度",
+        "firefly rainbow saturation": "萤火虫彩虹饱和度",
+        "firefly rainbow brightness": "萤火虫彩虹亮度",
+        "firefly length": "萤火虫长度",
+        "firefly factor": "萤火虫因子",
+        "firefly shaking": "萤火虫抖动",
+        "firefly amplitude": "萤火虫振幅"
+      },
+      "key pearl": {
+        "_value": "按键珍珠",
+        "activate key": "激活按键",
+        "pause on eat": "进食时暂停",
+        "delay": "延迟",
+        "switch back": "切换回来",
+        "switch delay": "切换延迟",
+        "swing hand": "挥手"
+      },
+      "mace aura": {
+        "_value": "重锤光环",
+        "mode": {
+          "_value": "模式",
+          "normal": "普通",
+          "mace": "重锤"
+        },
+        "range": "范围",
+        "move distance": "移动距离",
+        "paper server": "Paper 服务端",
+        "vclip": "纵向穿墙",
+        "damage vclip": "受伤穿墙",
+        "override vclip": "覆盖穿墙",
+        "swing hand": "挥手",
+        "cooldown": "冷却",
+        "cooldown base": "冷却基准",
+        "attack delay": "攻击延迟",
+        "players": "玩家",
+        "animals": "动物",
+        "mobs": "怪物",
+        "villagers": "村民"
+      },
+      "multi aura": {
+        "_value": "多重光环",
+        "range": "范围",
+        "min cps": "最小CPS",
+        "max cps": "最大CPS",
+        "fov": "视野角度",
+        "swing hand": "挥手",
+        "pause on containers": "容器暂停",
+        "player": "玩家",
+        "mob": "怪物",
+        "animal": "动物",
+        "villager": "村民",
+        "ambient": "环境生物",
+        "water": "水生生物",
+        "others": "其他",
+        "invisible": "隐身"
+      },
+      "packet mine": {
+        "_value": "数据包挖掘",
+        "pause on use": "使用时暂停",
+        "only main": "仅主手",
+        "switch mode": {
+          "_value": "切换模式",
+          "none": "无",
+          "delay": "延迟",
+          "silent": "静默"
+        },
+        "range": "范围",
+        "try break time": "尝试破坏时间",
+        "far cancel": "远距离取消",
+        "swing hand": "挥手",
+        "instant mine": "瞬挖",
+        "instant delay": "瞬挖延迟",
+        "fast bypass": "快速绕过",
+        "double break": "双挖",
+        "check ground": "检测地面",
+        "bypass ground": "绕过地面检测",
+        "client remove": "客户端移除",
+        "switch damage": "切换触发伤害",
+        "switch time": "切换时间",
+        "mine delay": "挖掘延迟",
+        "packet delay": "数据包延迟",
+        "damage": "伤害",
+        "render mode": {
+          "_value": "渲染模式",
+          "box": "方框",
+          "normal": "普通",
+          "shrink": "收缩",
+          "grow": "扩大"
+        },
+        "fading": "淡出",
+        "render time": "渲染时间",
+        "fade time": "淡出时间",
+        "fade side color": "淡出侧面颜色",
+        "fade line color": "淡出线条颜色",
+        "side start": "侧面起始颜色",
+        "side end": "侧面结束颜色",
+        "line start": "线条起始颜色",
+        "line end": "线条结束颜色",
+        "second side start": "副侧面起始颜色",
+        "second side end": "副侧面结束颜色",
+        "second line start": "副线条起始颜色",
+        "second line end": "副线条结束颜色"
+      },
+      "safe anchor": {
+        "_value": "安全重生锚",
+        "shield": "护盾",
+        "trigger key": "触发按键",
+        "mode": {
+          "_value": "模式",
+          "assist": "辅助",
+          "auto": "自动"
+        },
+        "place mode": {
+          "_value": "放置模式",
+          "adaptive": "自适应",
+          "cover": "覆盖"
+        },
+        "order": {
+          "_value": "顺序",
+          "shieldfirst": "护盾优先",
+          "chargefirst": "充能优先"
+        },
+        "rotate": "旋转",
+        "rotation speed min": "旋转速度最小值",
+        "rotation speed max": "旋转速度最大值",
+        "strict": "严格",
+        "break crystal": "破坏水晶",
+        "swapback": "切回原物品",
+        "anchor place min delay": "锚放置最小延迟",
+        "anchor place max delay": "锚放置最大延迟",
+        "shield place min delay": "护盾放置最小延迟",
+        "shield place max delay": "护盾放置最大延迟",
+        "multi shield": "多重护盾",
+        "multi shield chance": "多重护盾概率",
+        "max extra shields": "最大额外护盾",
+        "shield distance min": "护盾最小距离",
+        "shield distance max": "护盾最大距离",
+        "charge min delay": "充能最小延迟",
+        "charge max delay": "充能最大延迟",
+        "detonate min delay": "引爆最小延迟",
+        "detonate max delay": "引爆最大延迟",
+        "detonate slot": "引爆槽位",
+        "min health": "最小生命值",
+        "prediction": "预测",
+        "prediction strength": "预测强度",
+        "multi charge": "多重充能",
+        "multi charge chance": "多重充能概率",
+        "min extra charges": "最小额外充能",
+        "max extra charges": "最大额外充能",
+        "render": "渲染",
+        "line color": "线条颜色",
+        "side color": "侧面颜色",
+        "line width": "线宽"
+      },
+      "safe crystal": {
+        "_value": "安全水晶",
+        "auto break": "自动破坏",
+        "auto place": "自动放置",
+        "anti suicide": "防自杀"
+      },
+      "silent aim": {
+        "_value": "静默瞄准",
+        "weapon only": "仅武器",
+        "player": "玩家",
+        "mob": "怪物",
+        "animal": "动物",
+        "villagers": "村民",
+        "invisible": "隐身",
+        "range": "范围",
+        "fov": "视野角度"
+      },
+      "spear kill": {
+        "_value": "长矛击杀",
+        "lunge mode": {
+          "_value": "突进模式",
+          "directionbased": "基于方向",
+          "above": "上方"
+        },
+        "max range": "最大范围",
+        "lunge strength": "突进强度",
+        "above height": "上方高度",
+        "above height distance": "上方高度距离",
+        "stop distance": "停止距离",
+        "charge time": "蓄力时间",
+        "stop on target": "命中停止",
+        "auto switch": "自动切换",
+        "rotate": "转头",
+        "players": "玩家",
+        "mobs": "怪物",
+        "animals": "动物",
+        "villagers": "村民",
+        "invisible": "隐身"
+      },
+      "super knockback": {
+        "_value": "超级击退",
+        "mode": {
+          "_value": "模式",
+          "stopsprinting": "停止疾跑",
+          "backwards": "后退",
+          "noforwards": "停止前进"
+        },
+        "delay": "延迟",
+        "hurt time": "受伤时间"
+      },
+      "trigger bot": {
+        "_value": "自动攻击",
+        "range": "范围",
+        "random delay min": "随机延迟最小值",
+        "random delay max": "随机延迟最大值",
+        "attack cooldown": "攻击冷却",
+        "crit fall distance": "暴击掉落距离"
+      },
+      "zealot crystal+": {
+        "_value": "狂暴水晶+",
+        "general": "常规",
+        "force place": "强制放置",
+        "calculation": "计算",
+        "place": "放置",
+        "break": "敲击",
+        "render": "渲染",
+        "players": "玩家",
+        "mobs": "怪物",
+        "animals": "动物",
+        "max targets": "最大目标数",
+        "target range": "目标范围",
+        "yaw speed": "转头速度",
+        "place rotation range": "放置转头范围",
+        "break rotation range": "破坏转头范围",
+        "eating pause": "进食暂停",
+        "update delay": "更新延迟",
+        "global delay": "全局延迟",
+        "force place health": "强制放置生命值",
+        "force place armor rate": "强制放置护甲耐久阈值",
+        "force place min damage": "强制放置最小伤害",
+        "force place motion": "强制放置速度阈值",
+        "force place balance": "强制放置伤害平衡",
+        "force place while swording": "持剑时强制放置",
+        "assume instant mine": "假设瞬挖",
+        "no suicide": "防自杀",
+        "wall range": "穿墙范围",
+        "motion predict": "运动预测",
+        "predict ticks": "预测刻数",
+        "damage priority": {
+          "_value": "伤害优先级",
+          "efficient": "高效",
+          "aggressive": "激进"
+        },
+        "armor mode": {
+          "_value": "护甲模式",
+          "none": "无",
+          "pppp": "4保护",
+          "ppbp": "3保护1爆炸"
+        },
+        "lethal override": "斩杀覆盖",
+        "lethal threshold addition": "斩杀阈值附加",
+        "lethal max self damage": "斩杀最大自伤",
+        "safe max target damage reduction": "安全目标伤害损失上限",
+        "safe min self damage reduction": "安全自伤减少下限",
+        "colliding crystal extra self damage threshold": "碰撞水晶额外自伤阈值",
+        "place mode": {
+          "_value": "放置模式",
+          "off": "关闭",
+          "single": "单次",
+          "multi": "多次"
+        },
+        "packet place": {
+          "_value": "数据包放置",
+          "off": "关闭",
+          "weak": "弱",
+          "strong": "强"
+        },
+        "spam place": "连点放置",
+        "place switch mode": {
+          "_value": "放置切换模式",
+          "off": "关闭",
+          "legit": "正常",
+          "ghost": "静默"
+        },
+        "place swing": "放置挥手",
+        "place side bypass": {
+          "_value": "放置面绕过",
+          "up": "上",
+          "down": "下",
+          "closest": "最近"
+        },
+        "place min damage": "放置最小伤害",
+        "place max self damage": "放置最大自伤",
+        "place balance": "放置伤害平衡",
+        "place delay": "放置延迟",
+        "place range": "放置范围",
+        "place range mode": {
+          "_value": "放置范围模式",
+          "feet": "脚部",
+          "eyes": "眼睛"
+        },
+        "break mode": {
+          "_value": "破坏模式",
+          "off": "关闭",
+          "target": "目标",
+          "own": "自身",
+          "smart": "智能",
+          "all": "全部"
+        },
+        "2b2t": "2B2T",
+        "2b2t factor": "2B2T 因子",
+        "packet break": {
+          "_value": "数据包破坏",
+          "off": "关闭",
+          "target": "目标",
+          "own": "自身",
+          "smart": "智能",
+          "all": "全部"
+        },
+        "own timeout": "自身超时",
+        "anti weakness": {
+          "_value": "抗虚弱",
+          "off": "关闭",
+          "legit": "正常",
+          "ghost": "静默"
+        },
+        "swap delay": "切换延迟",
+        "break min damage": "破坏最小伤害",
+        "break max self damage": "破坏最大自伤",
+        "break balance": "破坏伤害平衡",
+        "break delay": "破坏延迟",
+        "break range": "破坏范围",
+        "break range mode": {
+          "_value": "破坏范围模式",
+          "feet": "脚部",
+          "eyes": "眼睛"
+        },
+        "swing mode": {
+          "_value": "挥手模式",
+          "none": "无",
+          "client": "客户端",
+          "packet": "数据包"
+        },
+        "swing hand": {
+          "_value": "挥手手位",
+          "auto": "自动",
+          "offhand": "副手",
+          "mainhand": "主手"
+        },
+        "render predict": {
+          "_value": "预测渲染",
+          "off": "关闭",
+          "single": "单目标",
+          "multi": "多目标"
+        },
+        "hud info": {
+          "_value": "HUD 信息",
+          "off": "关闭",
+          "speed": "速度",
+          "target": "目标",
+          "damage": "伤害",
+          "calculationtime": "计算耗时"
+        },
+        "filled alpha": "填充透明度",
+        "outline alpha": "边框透明度",
+        "target damage": "目标伤害",
+        "self damage": "自身伤害",
+        "render color": "渲染颜色",
+        "outline width": "边框宽度",
+        "moving length": "移动时长",
+        "fade length": "淡出时长"
+      },
+      "auto armor": {
+        "_value": "自动穿甲",
+        "head": {
+          "_value": "头盔附魔优先级",
+          "blast": "爆炸保护",
+          "protection": "保护"
+        },
+        "body": {
+          "_value": "胸甲附魔优先级",
+          "blast": "爆炸保护",
+          "protection": "保护"
+        },
+        "tights": {
+          "_value": "护腿附魔优先级",
+          "blast": "爆炸保护",
+          "protection": "保护"
+        },
+        "feet": {
+          "_value": "靴子附魔优先级",
+          "blast": "爆炸保护",
+          "protection": "保护"
+        },
+        "elytra priority": {
+          "_value": "鞘翅优先级",
+          "none": "无",
+          "always": "始终",
+          "elytraplus": "鞘翅飞行",
+          "ignore": "忽略"
+        },
+        "delay": "延迟",
+        "old version": "旧版模式",
+        "pause inventory": "打开界面时暂停",
+        "no move": "移动时暂停",
+        "ignore curse": "忽略绑定诅咒",
+        "strict": "严格模式"
+      },
+      "auto crossbow release": "弩自动松手",
+      "auto firework": {
+        "_value": "自动烟花",
+        "activate key": "激活按键",
+        "delay": "延迟",
+        "switch back": "切换回来",
+        "switch delay": "切换延迟"
+      },
+      "auto kouzi": {
+        "_value": "自动扣字",
+        "mode": {
+          "_value": "模式",
+          "txt": "文本",
+          "sentence": "语句"
+        },
+        "delay": "延迟",
+        "custom path": "自定义路径"
+      },
+      "auto ban": {
+        "_value": "自动封禁",
+        "order": {
+          "_value": "发送顺序",
+          "sequential": "依次",
+          "random": "随机"
+        },
+        "delay": "发送延迟"
+      },
+      "auto mlg": {
+        "_value": "自动落地水",
+        "interact delay": "交互延迟",
+        "collect delay ticks": "收水延迟刻数"
+      },
+      "auto tool": {
+        "_value": "自动工具",
+        "swap back": "切换回来",
+        "swap back delay": "切换回来延迟"
+      },
+      "bed nuker": {
+        "_value": "自动挖床",
+        "range": "范围",
+        "through walls": "穿墙",
+        "rotate": "转头",
+        "rotation speed": "转头速度",
+        "swing hand": "挥手",
+        "esp": "ESP"
+      },
+      "break cooldown": {
+        "_value": "自定义挖掘冷却",
+        "cooldown": "冷却时间"
+      },
+      "chest aura": {
+        "_value": "箱子光环",
+        "chests": "箱子",
+        "furnaces": "熔炉",
+        "blast furnaces": "高炉",
+        "smokers": "烟熏炉",
+        "brewing stands": "酿造台",
+        "swing": "挥手",
+        "pause on eat": "进食时暂停",
+        "require stealer": "需要小偷模块",
+        "ignore other opened": "忽略其他玩家已打开的容器",
+        "range": "范围",
+        "through wall range": "穿墙范围",
+        "cancel range": "取消范围",
+        "delay": "延迟",
+        "turn speed": "转头速度",
+        "disable in hypixel lobby": "在 Hypixel 大厅中禁用"
+      },
+      "disabler": {
+        "_value": "禁用器",
+        "aca duplicate slot": "ACA Duplicate Slot",
+        "aca fast switch": "ACA Fast Switch"
+      },
+      "elytra swap": {
+        "_value": "鞘翅切换",
+        "activate key": "激活按键",
+        "delay": "延迟",
+        "switch back": "切换回来",
+        "switch delay": "切换延迟",
+        "move to slot": "移动到槽位",
+        "elytra slot": "鞘翅槽位"
+      },
+      "fake player": {
+        "_value": "假人",
+        "name": "名称",
+        "copy inventory": "复制背包",
+        "record": "录制",
+        "playback": "回放"
+      },
+      "ghost hand": "幽灵手",
+      "helper": {
+        "_value": "辅助",
+        "self extinguish": "自动灭火",
+        "extinguish fire": "扑灭火焰",
+        "block lava": "阻挡岩浆",
+        "block water": "阻挡水流",
+        "speed": "速度",
+        "rotation priority": {
+          "_value": "旋转优先级",
+          "lowest": "最低",
+          "low": "低",
+          "medium": "中",
+          "high": "高",
+          "highest": "最高"
+        }
+      },
+      "input disabler": "输入禁用器",
+      "inv manager": {
+        "_value": "背包管理",
+        "mode": {
+          "_value": "模式",
+          "inventory": "背包",
+          "silent": "静默"
+        },
+        "pause on eat": "进食时暂停",
+        "pause on killaura": "KillAura 运行时暂停",
+        "pause on scaffold": "搭路时暂停",
+        "min delay": "最小延迟",
+        "max delay": "最大延迟",
+        "offhand item": {
+          "_value": "副手物品",
+          "none": "无",
+          "goldenapple": "金苹果",
+          "projectile": "抛射物",
+          "fishingrod": "钓鱼竿",
+          "block": "方块"
+        },
+        "auto armor": "自动穿甲",
+        "switch sword": "切换剑",
+        "sword slot": "剑槽位",
+        "switch block": "切换方块",
+        "block slot": "方块槽位",
+        "max block size": "最大方块数量",
+        "switch pickaxe": "切换镐子",
+        "pickaxe slot": "镐子槽位",
+        "switch axe": "切换斧头",
+        "axe slot": "斧头槽位",
+        "switch bow or crossbow": "切换弓/弩",
+        "bow slot": "弓槽位",
+        "bow priority": {
+          "_value": "弓优先级",
+          "crossbow": "弩",
+          "powerbow": "力量弓",
+          "punchbow": "冲击弓"
+        },
+        "max arrow size": "最大箭矢数量",
+        "switch water bucket": "切换水桶",
+        "water bucket slot": "水桶槽位",
+        "switch ender pearl": "切换末影珍珠",
+        "ender pearl slot": "末影珍珠槽位",
+        "switch fireball": "切换火球",
+        "fireball slot": "火球槽位",
+        "switch golden apple": "切换金苹果",
+        "golden apple slot": "金苹果槽位",
+        "throw items": "丢弃物品",
+        "keep water buckets": "保留水桶数量",
+        "keep lava buckets": "保留岩浆桶数量",
+        "keep eggs & snowballs": "保留鸡蛋与雪球",
+        "switch eggs & snowballs": "切换鸡蛋与雪球",
+        "eggs & snowballs slot": "鸡蛋与雪球槽位",
+        "max eggs & snowballs size": "最大鸡蛋与雪球数量",
+        "switch rod": "切换鱼竿",
+        "rod slot": "鱼竿槽位"
+      },
+      "jump cooldown": {
+        "_value": "自定义跳跃冷却",
+        "cooldown": "冷却时间"
+      },
+      "key friend": {
+        "_value": "按键好友",
+        "activate key": "激活按键"
+      },
+      "multi task": "多任务",
+      "no fall": {
+        "_value": "防摔落",
+        "mode": {
+          "_value": "模式",
+          "groundspoof": "地面欺骗",
+          "grimjump": "Grim 跳跃"
+        },
+        "fall distance": "摔落距离"
+      },
+      "no rotate": "禁止旋转",
+      "packet eat": "发包进食",
+      "sound fx": {
+        "_value": "音效",
+        "volume": "音量",
+        "delay": "延迟",
+        "hit sound": {
+          "_value": "攻击音效",
+          "uwu": "UwU",
+          "nya": "Nya",
+          "moan": "呻吟",
+          "off": "关闭"
+        }
+      },
+      "stealer": {
+        "_value": "小偷",
+        "min delay": "最小延迟",
+        "max delay": "最大延迟",
+        "auto close": "自动关闭",
+        "close delay": "关闭延迟",
+        "ender chest": "末影箱"
+      },
+      "timer": {
+        "_value": "变速",
+        "mode": {
+          "_value": "模式",
+          "always": "始终",
+          "balance": "平衡",
+          "slowbalance": "慢速平衡"
+        },
+        "activate key": "激活按键",
+        "multiplier": "倍率",
+        "max balance": "最大平衡值",
+        "ticks": "刻数"
+      },
+      "use cooldown": {
+        "_value": "自定义使用冷却",
+        "cooldown": "冷却时间"
+      },
+      "auto queue": {
+        "_value": "自动排队",
+        "queue mode": {
+          "_value": "排队模式",
+          "xin_2b2t": "2b2t.xin"
+        }
+      },
+      "elytra combat": {
+        "_value": "鞘翅战斗",
+        "general": "通用",
+        "mode": {
+          "_value": "模式",
+          "follow": "追人",
+          "mace": "重锤",
+          "spear": "长矛"
+        },
+        "switch mode key": "切换模式按键",
+        "target range": "目标范围",
+        "dynamic target": "动态换目标",
+        "only when no wasd": "仅在无移动输入时",
+        "auto control elytra": "自动控制鞘翅",
+        "target": "目标",
+        "players": "玩家",
+        "mobs": "怪物",
+        "animals": "动物",
+        "villagers": "村民",
+        "ambient": "环境生物",
+        "water": "水生生物",
+        "others": "其他生物",
+        "invisible": "隐身目标",
+        "follow friend": "跟随好友",
+        "predictor": {
+          "_value": "预测器",
+          "linear": "线性",
+          "quadratic": "二次",
+          "nv": "NV"
+        },
+        "predict ticks": "预测刻数",
+        "prediction history": "预测历史长度",
+        "follow": "追人",
+        "stop distance": "停止距离",
+        "follow ground height": "地面目标跟随高度",
+        "pathfinding": "寻路",
+        "search radius": "搜索半径",
+        "max nodes": "最大节点数",
+        "data size": "数据范围",
+        "mace": "重锤",
+        "mace range": "重锤交战距离",
+        "mace height": "重锤拉升高度",
+        "mace ground height": "地面目标拉升高度",
+        "mace min follow height": "最小跟随高度",
+        "mace y bias": "重锤 Y 轴偏置",
+        "mace pull up max ticks": "最大拉升刻数",
+        "mace use predictor": "重锤使用预测",
+        "mace attack threshold": "重锤攻击阈值",
+        "mace swing hand": "重锤挥手",
+        "mace anti shield": "重锤反盾",
+        "mace smooth flight": "平滑飞行",
+        "mace angle optimize": "角度优化",
+        "mace down angle": "俯冲角度",
+        "spear": "长矛",
+        "spear range": "长矛交战距离",
+        "spear min range": "长矛最小距离",
+        "spear lunge strength": "长矛冲锋力度",
+        "spear pull over ticks": "长矛脱离刻数",
+        "spear use predictor": "长矛使用预测",
+        "spear anti spear": "长矛反制",
+        "spear anti extra distance": "反制额外距离",
+        "log spear hit": "记录长矛命中",
+        "flight": "飞行",
+        "control mode": {
+          "_value": "控制模式",
+          "input": "输入控制",
+          "directvelocity": "直接速度"
+        },
+        "max flight speed": "最大飞行速度",
+        "allow firework": "允许烟花",
+        "render": "渲染",
+        "render vector": "渲染速度向量",
+        "render color": "渲染颜色",
+        "render width": "渲染线宽"
+      },
+      "dolphin": "海豚",
+      "auto sprint": "自动疾跑",
+      "blink": {
+        "_value": "闪现",
+        "tick": "闪现刻数",
+        "slow release": "慢释放",
+        "slow move": "慢移动",
+        "slow move tick": "慢移动刻数",
+        "fake player": "假人"
+      },
+      "eagle": {
+        "_value": "自动蹲起搭",
+        "min delay": "最小延迟",
+        "max delay": "最大延迟",
+        "direction check": "方向检查",
+        "jump check": "跳跃检查",
+        "pitch check": "俯仰角检查",
+        "blocks only": "仅手持方块",
+        "sneaking only": "仅潜行时"
+      },
+      "auto map": {
+        "_value": "自动扫图",
+        "auto launch": "自动起飞",
+        "spiral spacing": "螺旋间距",
+        "points per lap": "每圈点数",
+        "arrival distance": "到点距离",
+        "rotation speed": "转向速度",
+        "takeoff height": "起飞高度",
+        "takeoff firework": "起飞烟花",
+        "save interval": "保存间隔",
+        "write record": "写入记录",
+        "reset record": "重置记录"
+      },
+      "flight": {
+        "_value": "飞行",
+        "horizontal speed": "水平速度",
+        "vertical speed": "垂直速度"
+      },
+      "gui move": {
+        "_value": "GUI移动",
+        "sneak": "潜行"
+      },
+      "hole snap": {
+        "_value": "拉坑",
+        "general": "常规",
+        "speed": "速度",
+        "hole": "坑洞",
+        "render": "渲染",
+        "use step": "启用跨步",
+        "toggle step": "停用时关闭跨步",
+        "jump": "跳跃",
+        "jump cooldown": "跳跃冷却",
+        "range": "水平范围",
+        "down range": "向下范围",
+        "collisions to disable": "碰撞关闭次数",
+        "rubberbands to disable": "回弹关闭次数",
+        "speed boost": "速度加速",
+        "boosted speed": "加速速度",
+        "boost ticks": "加速刻数",
+        "timer": "变速",
+        "single target": "单一目标",
+        "hole depth": "坑洞深度",
+        "single holes": "单格坑洞",
+        "double holes": "双格坑洞",
+        "quad holes": "四格坑洞",
+        "line width": "线宽",
+        "color": "颜色"
+      },
+      "jump reset": "跳跃重置",
+      "keep sprint": "保持疾跑",
+      "movement fix": "移动修复",
+      "no slowdown": {
+        "_value": "无减速",
+        "mode": {
+          "_value": "模式",
+          "vanilla": "原版",
+          "grimblink": "Grim Blink",
+          "grim1_2": "Grim 1/2",
+          "grim1_3": "Grim 1/3"
+        },
+        "food": "食物",
+        "bow": "弓",
+        "crossbow": "弩",
+        "cobweb": "蜘蛛网"
+      },
+      "phase": {
+        "_value": "穿墙",
+        "mode": {
+          "_value": "模式",
+          "vanilla": "原版",
+          "pearl": "珍珠",
+          "sunrise": "Sunrise",
+          "forcemine": "强制挖掘",
+          "ccclip": "CCClip"
+        },
+        "swap mode": {
+          "_value": "切换模式",
+          "silent": "静默",
+          "invswitch": "背包切换"
+        },
+        "pause on phase": "穿墙时暂停",
+        "swing hand": "挥手",
+        "silent": "静默",
+        "wait break": "等待破坏",
+        "only on ground": "仅在地面上",
+        "auto disable": "自动关闭",
+        "break timeout": "破坏超时",
+        "pearl timeout": "珍珠超时",
+        "pitch": "俯仰角",
+        "strict": "严格"
+      },
+      "reverse step": {
+        "_value": "反向踏步",
+        "fall speed": "下落速度",
+        "fall distance": "下落距离",
+        "vehicles": "载具"
+      },
+      "safe walk": {
+        "_value": "安全行走",
+        "motion": "移动倍率",
+        "speed motion": "速度效果移动倍率",
+        "air": "空中",
+        "direction check": "方向检查",
+        "pitch check": "俯仰角检查",
+        "require press": "需要按住使用键",
+        "blocks only": "仅手持方块"
+      },
+      "telly": {
+        "_value": "Telly桥",
+        "auto swap": "自动切换",
+        "disable safewalk": "禁用 SafeWalk",
+        "show activation hitbox": "显示激活命中框",
+        "print": "状态打印",
+        "debug log": "调试日志",
+        "activation time": "激活计时",
+        "snap degrees": "吸附基准角"
+      },
+      "scaffold": {
+        "_value": "自动搭路",
+        "blacklisted blocks": "黑名单方块",
+        "toggle on teleport": "传送时切换",
+        "mode": {
+          "_value": "模式",
+          "tellybridge": "Telly桥",
+          "godbridge": "神桥",
+          "legit": "蹲起搭"
+        },
+        "swap mode": {
+          "_value": "切换模式",
+          "none": "无",
+          "normal": "普通",
+          "silent": "静默",
+          "invswitch": "背包切换"
+        },
+        "swap back": "停用还原",
+        "snap": "吸附",
+        "45 degrees": "45 度",
+        "rotation mode": {
+          "_value": "旋转模式",
+          "static": "静态",
+          "hypixel": "Hypixel",
+          "heypixel": "Heypixel"
+        },
+        "raytrace mode": {
+          "_value": "射线追踪模式",
+          "normal": "普通",
+          "strict": "严格"
+        },
+        "rotation speed": "旋转速度",
+        "rotation speed 2": "旋转速度 2",
+        "rotation back speed": "回转速度",
+        "telly ticks": "Telly刻数",
+        "place delay": "放置延迟",
+        "place delay random": "放置随机延迟",
+        "legit sneak delay": "蹲起搭潜行延迟",
+        "legit sneak random": "蹲起搭随机蹲起",
+        "legit mode speed": "蹲起搭旋转速度",
+        "swing hand": "挥手",
+        "render": "渲染",
+        "fade": "变淡",
+        "fade time": "淡出时间",
+        "shrink": "收缩",
+        "side color": "侧面颜色",
+        "line color": "线条颜色"
+      },
+      "speed": {
+        "_value": "速度",
+        "mode": {
+          "_value": "模式",
+          "strafe": "侧移",
+          "strafestrict": "严格侧移",
+          "grim": "Grim"
+        },
+        "collidespeed": "碰撞加速",
+        "strict": "严格",
+        "boatlongjump": "船只远跳",
+        "boatexpand": "船只碰撞扩展",
+        "boatspeed": "船只速度",
+        "boatjump": "船只跳跃",
+        "inwater": "水中启用",
+        "inblock": "方块内启用",
+        "airstop": "空中停止",
+        "lagtime": "回弹等待时间",
+        "jump": "自动跳跃",
+        "speed": "速度",
+        "explosionsboost": "爆炸加速",
+        "velocityboost": "击退加速",
+        "h-factor": "水平系数",
+        "v-factor": "垂直系数",
+        "cooldown": "加速冷却时间",
+        "slowness": "应用缓慢效果"
+      },
+      "step": {
+        "_value": "跨步",
+        "mode": {
+          "_value": "模式",
+          "vanilla": "原版",
+          "oldncp": "旧版 NCP",
+          "ncp": "NCP"
+        },
+        "height": "高度",
+        "timer": "变速",
+        "fast": "快速",
+        "feettrap pause": "脚部围困时暂停",
+        "in web pause": "蛛网中暂停",
+        "inside block pause": "方块内暂停",
+        "sneaking pause": "潜行时暂停"
+      },
+      "strafe": {
+        "_value": "侧移",
+        "air stop": "空中停止",
+        "auto jump": "自动跳跃"
+      },
+      "stuck": "卡空",
+      "target strafe": {
+        "_value": "目标环绕",
+        "radius": "环绕半径",
+        "points": "路径点数",
+        "require jump": "需要跳跃",
+        "speed only": "仅速度/飞行模块",
+        "draw radius": "绘制半径"
+      },
+      "velocity": {
+        "_value": "反击退",
+        "mode": {
+          "_value": "模式",
+          "cancel": "取消",
+          "reduce": "减少",
+          "delay": "延迟"
+        },
+        "server motion": "服务端移动",
+        "explosion": "爆炸",
+        "explosion only block": "仅方块内无爆炸",
+        "no water push": "无水流推动",
+        "no entity push": "无实体推动",
+        "no block push": "无方块推动",
+        "attack counts": "攻击次数",
+        "sprint ticks": "冲刺刻数",
+        "max delay": "最大延迟",
+        "swing hand": "挥手",
+        "delay ticks": "延迟刻数",
+        "jump reset": "跳跃重置"
+      },
+      "kill effect": {
+        "_value": "击杀特效",
+        "lightning": "闪电",
+        "explosion": "爆炸",
+        "squid": "鱿鱼",
+        "blood": "血液"
+      },
+      "anti alias": "抗锯齿",
+      "aspect ratio": {
+        "_value": "画面比例",
+        "ratio": "比例"
+      },
+      "better chat": {
+        "_value": "聊天栏美化",
+        "background color": "聊天背景颜色",
+        "input background color": "输入框背景颜色",
+        "chat radius": "聊天圆角半径",
+        "input radius": "输入框圆角半径",
+        "blur strength": "模糊强度",
+        "drop shadow": "阴影",
+        "shadow blur": "阴影模糊",
+        "shadow color": "阴影颜色"
+      },
+      "better scoreboard": {
+        "_value": "计分板美化",
+        "background color": "背景颜色",
+        "radius": "圆角半径",
+        "x offset": "X 偏移",
+        "y offset": "Y 偏移",
+        "background blur": "背景模糊",
+        "blur strength": "模糊强度",
+        "draw shadow": "绘制阴影",
+        "shadow blur": "阴影模糊",
+        "shadow color": "阴影颜色"
+      },
+      "block esp": {
+        "_value": "方块透视",
+        "block list": "方块列表",
+        "illegals": "非法方块",
+        "range": "范围",
+        "side color": "侧面颜色",
+        "line color": "线条颜色",
+        "blur": "模糊",
+        "blur strength": "模糊强度"
+      },
+      "block highlight": {
+        "_value": "方块高亮",
+        "mode": {
+          "_value": "模式",
+          "both": "两者",
+          "bothside": "两面",
+          "fill": "填充",
+          "filledside": "填充面",
+          "outline": "轮廓",
+          "outlinedside": "轮廓面"
+        },
+        "color": "颜色",
+        "line color": "线条颜色",
+        "line width": "线条宽度",
+        "blur": "模糊",
+        "blur strength": "模糊强度"
+      },
+      "camera clip": {
+        "_value": "相机穿透",
+        "distance": "距离",
+        "action": "动作",
+        "action smoothness": "动作平滑度",
+        "action max distance": "动作最大距离",
+        "better bob view": "优化视角摇晃"
+      },
+      "chams": {
+        "_value": "透视模型",
+        "no depth": "无视深度",
+        "players": "玩家",
+        "chests": "箱子"
+      },
+      "crystal chams": {
+        "_value": "水晶透视",
+        "side color": "侧面颜色",
+        "line color": "线条颜色",
+        "scale": "缩放",
+        "line width": "线条宽度"
+      },
+      "customsky": {
+        "_value": "自定义天空",
+        "shader": {
+          "_value": "着色器",
+          "cine": "电影",
+          "euabe": "Euabe",
+          "local": "Local"
+        },
+        "speed": "速度",
+        "color": "颜色",
+        "background color (local)": "背景颜色（Local）"
+      },
+      "esp 2d": {
+        "_value": "2D 透视",
+        "players": "玩家",
+        "friends": "好友",
+        "creatures": "生物",
+        "monsters": "怪物",
+        "ambients": "环境生物",
+        "others": "其他",
+        "render health": "显示血条",
+        "health bar width": "血条宽度",
+        "health bar outline": "血条轮廓",
+        "health bar outline width": "血条轮廓宽度",
+        "render box": "显示方框",
+        "box outline": "方框轮廓",
+        "players color": "玩家颜色",
+        "friends color": "好友颜色",
+        "creatures color": "生物颜色",
+        "monsters color": "怪物颜色",
+        "ambients color": "环境生物颜色",
+        "others color": "其他颜色",
+        "health color": "血条颜色"
+      },
+      "filter": {
+        "_value": "滤镜",
+        "mode": {
+          "_value": "模式",
+          "shader": "着色器",
+          "lightmap": "光照贴图"
+        },
+        "base color": "底色"
+      },
+      "free camera": {
+        "_value": "自由视角",
+        "speed": "移动速度",
+        "speed scroll sensitivity": "滚轮调速灵敏度",
+        "stay sneaking": "保持潜行",
+        "toggle on damage": "受伤时关闭",
+        "toggle on death": "死亡时关闭",
+        "toggle on log": "断开时关闭",
+        "reload chunks": "重新加载区块",
+        "show hands": "显示手臂",
+        "rotate": "转头",
+        "static": "固定视角"
+      },
+      "fullbright": {
+        "_value": "全亮",
+        "mode": {
+          "_value": "模式",
+          "gamma": "伽马",
+          "potion": "夜视效果"
+        }
+      },
+      "game animation": {
+        "_value": "游戏动画",
+        "hotbar": "快捷栏",
+        "inventory": "物品栏"
+      },
+      "hand view": {
+        "_value": "手部视图",
+        "main hand": "主手",
+        "off hand": "副手",
+        "arm": "空手手臂",
+        "disable swap main": "禁用主手交换",
+        "disable swap off": "禁用副手交换",
+        "blocking animation": "格挡动画",
+        "blocking mode": {
+          "_value": "格挡模式",
+          "v1_7": "1.7",
+          "pushdown": "下压",
+          "scale": "缩放",
+          "leaked": "裂痕",
+          "ninja": "忍者",
+          "newexhibition": "New Exhibition",
+          "oldexhibition": "Old Exhibition"
+        },
+        "swing mode": {
+          "_value": "挥手模式",
+          "vanilla": "原版",
+          "flux": "Flux"
+        },
+        "only weapon": "仅武器",
+        "modify swing duration": "修改挥手时长",
+        "swing duration": "挥手时长",
+        "visual swing on use": "使用时视觉挥手",
+        "only on block": "仅方块",
+        "custom transform": "自定义手部变换",
+        "main hand scale x": "X 轴缩放",
+        "main hand scale y": "Y 轴缩放",
+        "main hand scale z": "Z 轴缩放",
+        "main hand position x": "X 轴位置",
+        "main hand position y": "Y 轴位置",
+        "main hand position z": "Z 轴位置",
+        "main hand rotation x": "X 轴旋转",
+        "main hand rotation y": "Y 轴旋转",
+        "main hand rotation z": "Z 轴旋转",
+        "off hand scale x": "X 轴缩放",
+        "off hand scale y": "Y 轴缩放",
+        "off hand scale z": "Z 轴缩放",
+        "off hand position x": "X 轴位置",
+        "off hand position y": "Y 轴位置",
+        "off hand position z": "Z 轴位置",
+        "off hand rotation x": "X 轴旋转",
+        "off hand rotation y": "Y 轴旋转",
+        "off hand rotation z": "Z 轴旋转",
+        "arm scale x": "X 轴缩放",
+        "arm scale y": "Y 轴缩放",
+        "arm scale z": "Z 轴缩放",
+        "arm position x": "X 轴位置",
+        "arm position y": "Y 轴位置",
+        "arm position z": "Z 轴位置",
+        "arm rotation x": "X 轴旋转",
+        "arm rotation y": "Y 轴旋转",
+        "arm rotation z": "Z 轴旋转"
+      },
+      "hat": {
+        "_value": "帽子",
+        "mode": {
+          "_value": "模式",
+          "astolfo": "Astolfo",
+          "sexy": "Sexy",
+          "fade": "渐变"
+        },
+        "points": "节点数",
+        "size": "大小",
+        "offset": "偏移",
+        "color": "颜色",
+        "second color": "第二颜色",
+        "only third person": "仅第三人称"
+      },
+      "health": "血量显示",
+      "hit particles": {
+        "_value": "受击粒子",
+        "mode": {
+          "_value": "模式",
+          "stars": "星星",
+          "hearts": "爱心",
+          "bloom": "辉光"
+        },
+        "physics": {
+          "_value": "物理",
+          "fall": "下落",
+          "fly": "漂浮"
+        },
+        "color mode": {
+          "_value": "颜色模式",
+          "custom": "自定义",
+          "sync": "同步"
+        },
+        "color": "颜色",
+        "only self": "仅自身",
+        "amount": "数量",
+        "life time": "生命周期",
+        "speed": "速度",
+        "scale": "缩放"
+      },
+      "hole esp": {
+        "_value": "坑洞透视",
+        "general": "常规",
+        "air": "可填位置",
+        "unsafe": "非安全坑",
+        "safe": "安全坑",
+        "wall": "基岩墙",
+        "wall side": "墙侧开口",
+        "start fade": "开始淡出距离",
+        "distance": "扫描距离",
+        "height": "坑洞高度",
+        "update delay": "更新延迟",
+        "air height": "可填位置高度",
+        "air y check": "限制可填位置高度",
+        "air fill": "可填位置填充",
+        "air fill color": "可填位置填充颜色",
+        "air fade": "可填位置渐变",
+        "air fade color": "可填位置渐变颜色",
+        "air box": "可填位置边框",
+        "air box color": "可填位置边框颜色",
+        "unsafe fill": "非安全坑填充",
+        "unsafe fill color": "非安全坑填充颜色",
+        "unsafe fade": "非安全坑渐变",
+        "unsafe fade color": "非安全坑渐变颜色",
+        "unsafe box": "非安全坑边框",
+        "unsafe box color": "非安全坑边框颜色",
+        "safe fill": "安全坑填充",
+        "safe fill color": "安全坑填充颜色",
+        "safe fade": "安全坑渐变",
+        "safe fade color": "安全坑渐变颜色",
+        "safe box": "安全坑边框",
+        "safe box color": "安全坑边框颜色",
+        "wall height": "基岩墙高度",
+        "side check": "检查墙侧开口",
+        "wall fill": "基岩墙填充",
+        "wall fill color": "基岩墙填充颜色",
+        "wall fade": "基岩墙渐变",
+        "wall fade color": "基岩墙渐变颜色",
+        "wall box": "基岩墙边框",
+        "wall box color": "基岩墙边框颜色",
+        "wall side fill": "墙侧开口填充",
+        "wall side fill color": "墙侧开口填充颜色",
+        "wall side fade": "墙侧开口渐变",
+        "wall side fade color": "墙侧开口渐变颜色",
+        "wall side box": "墙侧开口边框",
+        "wall side box color": "墙侧开口边框颜色"
+      },
+      "item physics": "物品物理",
+      "jump circle": {
+        "_value": "跳跃圆环",
+        "mode": {
+          "_value": "模式",
+          "default": "默认",
+          "portal": "传送门"
+        },
+        "ease out": "缓出",
+        "rotate speed": "旋转速度",
+        "circle scale": "圆环缩放",
+        "only self": "仅自身"
+      },
+      "logout spots": {
+        "_value": "登出位置",
+        "notifications": "通知",
+        "ignore bots": "忽略机器人",
+        "render mode": {
+          "_value": "渲染模式",
+          "model": "模型",
+          "box": "方框"
+        },
+        "side color": "侧面颜色",
+        "line color": "线条颜色"
+      },
+      "mas effects": {
+        "_value": "战斗视觉特效",
+        "general": "常规",
+        "mace": "重锤",
+        "hitboxes": "碰撞箱",
+        "wind particles": "风弹粒子",
+        "custom totem effect": "自定义图腾效果",
+        "totem effect opacity": "图腾效果透明度",
+        "player death effect": "玩家死亡效果",
+        "pearl trail particles": "末影珍珠轨迹",
+        "pearl trail opacity": "珍珠轨迹透明度",
+        "glide icon": "滑翔图标",
+        "mace shockwave": "重锤冲击波",
+        "mace shockwave size": "冲击波大小",
+        "mace shockwave opacity": "冲击波透明度",
+        "mace spark": "重锤火花",
+        "mace flash": "重锤闪光",
+        "shield effect": "盾牌冲击效果",
+        "armor particles": "破甲碎屑",
+        "legacy mace shockwave": "移除冲击波尖刺",
+        "custom hitbox": "自定义碰撞箱",
+        "pearl hitbox colors": "珍珠碰撞箱着色",
+        "pearl allies": "珍珠盟友",
+        "self pearl color": "自己的珍珠颜色",
+        "ally pearl color": "盟友珍珠颜色",
+        "other pearl color": "其他玩家珍珠颜色",
+        "mob hitbox opacity": "生物碰撞箱透明度",
+        "player hitbox opacity": "玩家碰撞箱透明度",
+        "hitbox fade distance": "碰撞箱淡出距离",
+        "projectile fade distance": "投射物渐显距离"
+      },
+      "motion blur": {
+        "_value": "动态模糊",
+        "strength": "强度",
+        "samples": "采样数",
+        "algorithm": {
+          "_value": "算法",
+          "backwards": "向后",
+          "centered": "居中"
+        },
+        "depth blur": "深度位移",
+        "third person": "第三人称",
+        "refresh rate scaling": "按刷新率缩放"
+      },
+      "name tags": {
+        "_value": "名字标签",
+        "range": "范围",
+        "scale": "缩放",
+        "limit min scale": "限制最小缩放",
+        "min scale": "最小缩放",
+        "height offset": "高度偏移",
+        "show self": "显示自己",
+        "friend status": "好友标识",
+        "team status": "队伍标识",
+        "show health": "显示生命值",
+        "outline": "描边",
+        "name color": "名称颜色",
+        "friend color": "好友颜色",
+        "team color": "队伍颜色",
+        "health color": "生命文字颜色",
+        "heart color": "心形颜色",
+        "background color": "背景颜色",
+        "outline color": "描边颜色",
+        "background blur": "背景模糊",
+        "blur strength": "模糊强度",
+        "drop shadow": "阴影",
+        "shadow blur": "阴影模糊",
+        "shadow color": "阴影颜色"
+      },
+      "no ghost blocks": {
+        "_value": "无幽灵方块",
+        "breaking": "挖掘",
+        "placing": "放置"
+      },
+      "no render": {
+        "_value": "移除渲染",
+        "portal overlay": "传送门遮罩",
+        "spyglass overlay": "望远镜遮罩",
+        "nausea": "反胃",
+        "fire overlay": "火焰遮罩",
+        "liquid overlay": "液体遮罩",
+        "block overlay": "方块遮罩",
+        "vignette": "暗角",
+        "totem animation": "图腾动画",
+        "eat particles": "进食粒子",
+        "enchant glint": "附魔光效",
+        "boss bar": "Boss 血条",
+        "scoreboard": "计分板",
+        "chat": "聊天栏",
+        "crosshair": "准星",
+        "title": "标题",
+        "held item name": "手持物品名称",
+        "obfuscation": "混淆文字",
+        "potion icons": "药水图标",
+        "weather": "天气",
+        "world border": "世界边界",
+        "blindness": "失明",
+        "darkness": "黑暗",
+        "fog": "迷雾",
+        "ench table book": "附魔台书本",
+        "sign text": "告示牌文字",
+        "block break overlay": "方块破坏遮罩",
+        "beacon beams": "信标光束",
+        "falling blocks": "下落方块",
+        "cave culling": "洞穴剔除",
+        "map markers": "地图标记",
+        "map contents": "地图内容",
+        "banners": "旗帜",
+        "firework explosions": "烟花爆炸",
+        "barrier invisibility": "屏障隐形效果",
+        "texture rotations": "纹理旋转",
+        "entities": "实体",
+        "drop spawn packet": "丢弃生成数据包",
+        "no armor": "无盔甲",
+        "no mob in spawner": "刷怪笼内无生物",
+        "no dead entities": "无死亡实体",
+        "no nametags": "无名称标签"
+      },
+      "particles": {
+        "_value": "粒子",
+        "fire flies": "萤火虫",
+        "ff count": "萤火虫数量",
+        "ff size": "萤火虫大小",
+        "mode": {
+          "_value": "模式",
+          "off": "关闭",
+          "snowflake": "雪花",
+          "stars": "星星",
+          "hearts": "爱心",
+          "dollars": "金币",
+          "bloom": "辉光"
+        },
+        "count": "数量",
+        "size": "大小",
+        "color mode": {
+          "_value": "颜色模式",
+          "custom": "自定义",
+          "sync": "同步"
+        },
+        "color": "颜色",
+        "physics": {
+          "_value": "物理",
+          "drop": "下落",
+          "fly": "漂浮"
+        }
+      },
+      "pop chams": {
+        "_value": "死亡透视",
+        "ignore self": "忽略自身",
+        "render time": "渲染时间",
+        "y modifier": "Y轴修正",
+        "y easing": {
+          "_value": "Y轴缓动",
+          "linear": "线性",
+          "decelerate": "减速",
+          "smooth_step": "平滑步",
+          "ease_in_quad": "二次缓入",
+          "ease_out_quad": "二次缓出",
+          "ease_in_out_quad": "二次缓入缓出",
+          "ease_in_cubic": "三次缓入",
+          "ease_out_cubic": "三次缓出",
+          "ease_in_out_cubic": "三次缓入缓出",
+          "ease_in_quart": "四次缓入",
+          "ease_out_quart": "四次缓出",
+          "ease_in_out_quart": "四次缓入缓出",
+          "ease_in_quint": "五次缓入",
+          "ease_out_quint": "五次缓出",
+          "ease_in_out_quint": "五次缓入缓出",
+          "ease_in_sine": "正弦缓入",
+          "ease_out_sine": "正弦缓出",
+          "ease_in_out_sine": "正弦缓入缓出",
+          "ease_in_expo": "指数缓入",
+          "ease_out_expo": "指数缓出",
+          "ease_in_out_expo": "指数缓入缓出",
+          "ease_in_circ": "圆缓入",
+          "ease_out_circ": "圆缓出",
+          "ease_in_out_circ": "圆缓入缓出",
+          "sigmoid": "S形",
+          "ease_out_elastic": "弹性缓出",
+          "ease_in_back": "回退缓入",
+          "ease_out_back": "回退缓出",
+          "dynamic_island": "灵动岛"
+        },
+        "scale modifier": "缩放修正",
+        "fade out": "淡出",
+        "side color": "侧面颜色",
+        "line color": "线条颜色"
+      },
+      "shaders": {
+        "_value": "着色器",
+        "targets": "渲染目标",
+        "entity shader": "实体着色器",
+        "hands shader": "手部着色器",
+        "chest shader": "箱子着色器",
+        "hands": "手部",
+        "players": "玩家",
+        "self": "自身",
+        "friends": "好友",
+        "crystals": "水晶",
+        "chests": "箱子",
+        "creatures": "生物",
+        "monsters": "怪物",
+        "ambients": "环境生物",
+        "others": "其他",
+        "max range": "最大范围",
+        "mode": {
+          "_value": "模式",
+          "default": "默认",
+          "smoke": "烟雾",
+          "gradient": "渐变",
+          "snow": "雪花",
+          "fade": "淡出"
+        },
+        "outline mode": {
+          "_value": "描边模式",
+          "outline": "描边",
+          "glow": "发光"
+        },
+        "glow color mode": {
+          "_value": "发光颜色模式",
+          "solid": "单色",
+          "gradient": "渐变"
+        },
+        "glow radius": "发光半径",
+        "glow exposure": "发光曝光",
+        "glow color": "发光颜色",
+        "glow color 1": "发光颜色 1",
+        "glow color 2": "发光颜色 2",
+        "glow gradient speed": "发光渐变速度",
+        "gradient factor": "渐变因子",
+        "gradient": "渐变",
+        "gradient alpha": "渐变透明度",
+        "line width": "线条宽度",
+        "quality": "质量",
+        "smoke octaves": "烟雾八度",
+        "fill alpha": "填充透明度",
+        "smoke glow": "烟雾发光",
+        "outline": "轮廓",
+        "smoke outline": "烟雾轮廓",
+        "smoke outline 2": "烟雾轮廓 2",
+        "fill": "填充",
+        "smoke fill": "烟雾填充",
+        "smoke fill 2": "烟雾填充 2",
+        "friends color": "好友颜色",
+        "hands mode": {
+          "_value": "手部模式",
+          "default": "默认",
+          "smoke": "烟雾",
+          "gradient": "渐变",
+          "snow": "雪花",
+          "fade": "淡出"
+        },
+        "hands outline mode": {
+          "_value": "手部描边模式",
+          "outline": "描边",
+          "glow": "发光"
+        },
+        "hands glow color mode": {
+          "_value": "手部发光颜色模式",
+          "solid": "单色",
+          "gradient": "渐变"
+        },
+        "hands glow radius": "手部发光半径",
+        "hands glow exposure": "手部发光曝光",
+        "hands glow color": "手部发光颜色",
+        "hands glow color 1": "手部发光颜色 1",
+        "hands glow color 2": "手部发光颜色 2",
+        "hands glow gradient speed": "手部发光渐变速度",
+        "hands gradient factor": "手部渐变因子",
+        "hands gradient": "手部渐变",
+        "hands gradient alpha": "手部渐变透明度",
+        "hands line width": "手部线条宽度",
+        "hands quality": "手部质量",
+        "hands smoke octaves": "手部烟雾八度",
+        "hands fill alpha": "手部填充透明度",
+        "hands smoke glow": "手部烟雾发光",
+        "hands outline": "手部轮廓",
+        "hands smoke outline": "手部烟雾轮廓",
+        "hands smoke outline 2": "手部烟雾轮廓 2",
+        "hands fill": "手部填充",
+        "hands smoke fill": "手部烟雾填充",
+        "hands smoke fill 2": "手部烟雾填充 2",
+        "chest mode": {
+          "_value": "箱子模式",
+          "default": "默认",
+          "smoke": "烟雾",
+          "gradient": "渐变",
+          "snow": "雪花",
+          "fade": "淡出"
+        },
+        "chest outline mode": {
+          "_value": "箱子描边模式",
+          "outline": "描边",
+          "glow": "发光"
+        },
+        "chest glow color mode": {
+          "_value": "箱子发光颜色模式",
+          "solid": "单色",
+          "gradient": "渐变"
+        },
+        "chest glow radius": "箱子发光半径",
+        "chest glow exposure": "箱子发光曝光",
+        "chest glow color": "箱子发光颜色",
+        "chest glow color 1": "箱子发光颜色 1",
+        "chest glow color 2": "箱子发光颜色 2",
+        "chest glow gradient speed": "箱子发光渐变速度",
+        "chest gradient factor": "箱子渐变因子",
+        "chest gradient": "箱子渐变",
+        "chest gradient alpha": "箱子渐变透明度",
+        "chest line width": "箱子线条宽度",
+        "chest quality": "箱子质量",
+        "chest smoke octaves": "箱子烟雾八度",
+        "chest fill alpha": "箱子填充透明度",
+        "chest smoke glow": "箱子烟雾发光",
+        "chest outline": "箱子轮廓",
+        "chest smoke outline": "箱子烟雾轮廓",
+        "chest smoke outline 2": "箱子烟雾轮廓 2",
+        "chest fill": "箱子填充",
+        "chest smoke fill": "箱子烟雾填充",
+        "chest smoke fill 2": "箱子烟雾填充 2"
+      },
+      "sneak tweak": {
+        "_value": "潜行优化",
+        "smoothing": "平滑",
+        "speed percentage": "速度百分比",
+        "sneaking eye height": {
+          "_value": "潜行视野高度",
+          "default": "默认",
+          "custom": "自定义",
+          "pre_1_14": "1.14前",
+          "pre_1_9": "1.9前"
+        },
+        "custom sneaking eye height": "自定义潜行视野高度",
+        "third person eye height": "第三人称视野高度"
+      },
+      "title replace": {
+        "_value": "标题替换",
+        "value": "替换文本",
+        "gradient": "渐变",
+        "color": "颜色",
+        "start color": "起始颜色",
+        "end color": "结束颜色"
+      },
+      "totem animation": {
+        "_value": "图腾动画",
+        "mode": {
+          "_value": "模式",
+          "fadeout": "淡出",
+          "size": "大小",
+          "otkisuli": "Otkisuli",
+          "insert": "插入",
+          "fall": "下落",
+          "rocket": "火箭",
+          "roll": "翻滚"
+        },
+        "speed": "速度"
+      },
+      "tnt timer": {
+        "_value": "TNT计时器",
+        "danger radius": "危险半径",
+        "lethal radius": "致命半径",
+        "outer thickness": "外圈厚度",
+        "inner thickness": "内圈厚度",
+        "alpha": "透明度",
+        "segments": "分段数",
+        "sphere rings": "球体环数",
+        "filled sphere": "实心球体",
+        "wireframe sphere": "线框球体",
+        "pulse near explosion": "爆炸临近时脉冲",
+        "pulse threshold (s)": "脉冲阈值（秒）",
+        "pulse amplitude": "脉冲幅度",
+        "pulse speed (hz)": "脉冲速度（Hz）"
+      },
+      "trajectories": {
+        "_value": "弹道预测",
+        "general": "常规",
+        "render": "渲染",
+        "items": "物品",
+        "other players": "其他玩家",
+        "fired projectiles": "已发射投射物",
+        "ignore wither skulls": "忽略凋灵之首",
+        "simulation steps": "模拟步数",
+        "ignore first ticks": "忽略起始刻",
+        "line color": "轨迹颜色",
+        "line width": "轨迹宽度",
+        "impact fill": "落点填充",
+        "impact outline": "落点描边",
+        "impact fill color": "落点填充颜色",
+        "impact outline color": "落点描边颜色",
+        "render position boxes": "显示逐刻位置",
+        "position box size": "位置方框大小",
+        "position fill color": "位置填充颜色",
+        "position outline color": "位置描边颜色"
+      },
+      "world tweaks": {
+        "_value": "世界调整",
+        "fog modify": "修改迷雾",
+        "fog start": "迷雾起点",
+        "fog end": "迷雾终点",
+        "fog color": "迷雾颜色",
+        "change time": "修改时间",
+        "time": "时间"
+      },
+      "xray": {
+        "_value": "X光",
+        "plugin": {
+          "_value": "插件",
+          "old": "旧版",
+          "new": "新版"
+        },
+        "wallhack": "穿墙",
+        "ore deobf": "矿石去混淆",
+        "fast": "快速",
+        "delay": "延迟",
+        "radius": "半径",
+        "up": "向上",
+        "down": "向下",
+        "netherite": "下界合金",
+        "diamond ": "钻石",
+        "gold": "金",
+        "iron": "铁",
+        "emerald": "绿宝石",
+        "redstone": "红石",
+        "lapis": "青金石",
+        "coal": "煤",
+        "quartz": "石英",
+        "water": "水",
+        "lava": "岩浆"
+      }
+    },
+    "elements": {
+      "player info": {
+        "_value": "玩家信息",
+        "players": "玩家",
+        "distance": "距离",
+        "health": "生命",
+        "pops": "图腾",
+        "direction": "朝向",
+        "empty": "附近没有玩家",
+        "scale": "缩放",
+        "width": "宽度",
+        "text glow": "文字辉光",
+        "glow radius": "辉光半径",
+        "glow intensity": "辉光强度",
+        "range": "范围",
+        "max players": "最大玩家数",
+        "show self": "显示自己",
+        "show heads": "显示头像",
+        "corner radius": "圆角半径",
+        "background color": "背景颜色",
+        "header color": "表头颜色",
+        "text color": "文本颜色",
+        "drop shadow": "阴影",
+        "shadow blur": "阴影模糊",
+        "shadow color": "阴影颜色",
+        "background blur": "背景模糊",
+        "blur strength": "模糊强度"
+      },
+      "notifications": {
+        "_value": "通知",
+        "preview": {
+          "title": "常驻模式",
+          "message": "拖动调整位置"
+        },
+        "style": {
+          "_value": "样式",
+          "nvidia": "英伟达",
+          "quantum": "量子通知",
+          "akarin": "Akarin"
+        },
+        "scale": "缩放",
+        "font scale": "字体缩放",
+        "subtitle y offset": "副标题纵向偏移",
+        "width": "长度",
+        "height": "高度",
+        "background alpha": "背景透明度",
+        "display time": "显示时间",
+        "background color": "背景颜色",
+        "background blur": "背景模糊",
+        "blur strength": "模糊强度",
+        "drop shadow": "阴影",
+        "shadow blur": "阴影模糊",
+        "shadow color": "阴影颜色",
+        "quantum display time": "量子显示时间",
+        "akarin background blur": "Akarin 背景模糊",
+        "akarin blur strength": "Akarin 模糊强度",
+        "akarin background alpha": "Akarin 背景透明度",
+        "akarin radius": "Akarin 圆角半径",
+        "akarin display time": "Akarin 显示时间"
+      },
+      "hotkey": {
+        "_value": "Hotkey",
+        "color mode": {
+          "_value": "颜色模式",
+          "single": "单色",
+          "double": "双色"
+        },
+        "color": "颜色",
+        "color 1": "颜色 1",
+        "color 2": "颜色 2",
+        "shadow color": {
+          "_value": "阴影颜色",
+          "black": "黑色",
+          "follow": "跟随"
+        },
+        "show suffix": "显示后缀"
+      },
+      "inventory hud": {
+        "_value": "背包 HUD",
+        "scale": "缩放",
+        "corner radius": "圆角半径",
+        "background color": "背景颜色",
+        "slot color": "槽位颜色",
+        "drop shadow": "阴影",
+        "shadow blur": "阴影模糊",
+        "shadow color": "阴影颜色",
+        "background blur": "背景模糊",
+        "blur strength": "模糊强度",
+        "show count": "显示数量"
+      },
+      "island": {
+        "_value": "灵动岛",
+        "target": "目标",
+        "scaffold blocks": "脚手架方块",
+        "timer balance": "计时器余额",
+        "tab list": "玩家列表",
+        "music": "音乐",
+        "background color": "背景颜色",
+        "drop shadow": "阴影",
+        "background blur": "背景模糊",
+        "blur strength": "模糊强度",
+        "shadow blur": "阴影模糊",
+        "shadow color": "阴影颜色",
+        "outline": "轮廓",
+        "outline width": "轮廓宽度",
+        "outline color": "轮廓颜色",
+        "text glitch": "文本故障",
+        "glitch color": "故障颜色",
+        "chromatic x": "色差 X",
+        "chromatic y": "色差 Y",
+        "glitch glow radius": "故障辉光半径",
+        "glitch glow intensity": "故障辉光强度",
+        "slice height": "切片高度",
+        "slice amount": "切片数量",
+        "glitch strength": "故障强度",
+        "scanline strength": "扫描线强度",
+        "noise strength": "噪声强度"
+      },
+      "module list": {
+        "_value": "模块列表",
+        "mode": {
+          "_value": "模式",
+          "simple": "简洁",
+          "normal": "普通"
+        },
+        "horizontal padding": "左右内边距",
+        "vertical padding": "上下内边距",
+        "line width": "线宽",
+        "show suffix": "显示后缀",
+        "font size": "字体大小",
+        "text glow": "文字辉光",
+        "glow radius": "辉光半径",
+        "glow intensity": "辉光强度",
+        "slider speed": "滑动速度",
+        "background": "背景",
+        "background color": "背景颜色",
+        "drop shadow": "阴影",
+        "shadow blur": "阴影模糊",
+        "shadow color mode": {
+          "_value": "阴影颜色模式",
+          "single": "单色",
+          "double": "双色",
+          "rainbow": "彩虹",
+          "fade": "淡入淡出"
+        },
+        "shadow gradient length": "阴影渐变长度",
+        "shadow color": "阴影颜色",
+        "shadow color 2": "阴影颜色 2",
+        "color mode": {
+          "_value": "颜色模式",
+          "single": "单色",
+          "double": "双色",
+          "rainbow": "彩虹",
+          "fade": "淡入淡出"
+        },
+        "double gradient length": "双色渐变长度",
+        "rainbow speed": "彩虹速度",
+        "rainbow spread": "彩虹分段间距",
+        "rainbow hue offset": "彩虹色相偏移",
+        "rainbow saturation": "彩虹饱和度",
+        "rainbow brightness": "彩虹亮度",
+        "rainbow alpha": "彩虹透明度",
+        "shadow rainbow alpha": "阴影彩虹透明度",
+        "blur": "模糊",
+        "blur strength": "模糊强度",
+        "theme color 1": "主题颜色 1",
+        "theme color 2": "主题颜色 2"
+      },
+      "mtf": {
+        "_value": "补佳乐",
+        "size": "大小",
+        "speed": "速度",
+        "color": "颜色"
+      },
+      "scaffold block": {
+        "_value": "搭路方块",
+        "scale": "缩放",
+        "corner radius": "圆角半径",
+        "background color": "背景颜色",
+        "text color": "文本颜色",
+        "text secondary": "次要文本颜色",
+        "drop shadow": "阴影",
+        "shadow blur": "阴影模糊",
+        "shadow color": "阴影颜色",
+        "background blur": "背景模糊",
+        "blur strength": "模糊强度",
+        "smooth number": "平滑数字",
+        "number delay": "数字延迟"
+      },
+      "target hud": {
+        "_value": "目标 HUD",
+        "style": {
+          "_value": "样式",
+          "modern": "现代",
+          "akrien": "Akrien"
+        },
+        "scale": "缩放",
+        "width": "宽度",
+        "height": "高度",
+        "radius": "半径",
+        "blur strength": "模糊强度",
+        "bar height": "条高度",
+        "bar radius": "条半径",
+        "name size": "名称大小",
+        "delay bar": "延迟条",
+        "delay wait": "延迟等待",
+        "delay time": "延迟时间",
+        "delay speed": "延迟速度",
+        "bar outline": "条边框",
+        "bar outline width": "条边框宽度",
+        "background color": "背景颜色",
+        "bar background color": "条背景颜色",
+        "bar fill color": "条填充颜色",
+        "delay bar color": "延迟条颜色",
+        "bar outline color": "条边框颜色",
+        "text color": "文本颜色",
+        "drop shadow": "阴影",
+        "shadow blur": "阴影模糊",
+        "shadow color": "阴影颜色"
+      },
+      "victory banner": {
+        "_value": "胜利横幅",
+        "general": "常规",
+        "trigger": "触发",
+        "appearance": "外观",
+        "trigger mode": {
+          "_value": "触发模式",
+          "off": "关闭",
+          "title": "标题",
+          "kill": "击杀",
+          "chat": "聊天"
+        },
+        "title triggers": "标题触发词",
+        "chat triggers": "聊天触发词",
+        "title": "标题",
+        "subtitle": "副标题",
+        "hold time": "停留时间",
+        "scale": "缩放",
+        "title scale": "标题缩放",
+        "subtitle scale": "副标题缩放",
+        "accent color": "强调色",
+        "subtitle color": "副标题颜色",
+        "background color": "背景颜色",
+        "background blur": "背景模糊",
+        "blur strength": "模糊强度"
+      },
+      "watermark": {
+        "_value": "水印",
+        "text": "文本",
+        "style": {
+          "_value": "风格",
+          "tradition": "传统",
+          "glitch": "故障霓虹",
+          "sakura": "桜"
+        },
+        "font mode": {
+          "_value": "字体模式",
+          "default": "默认",
+          "osakachips": "Osaka Chips"
+        },
+        "scale": "缩放",
+        "text color": "文本颜色",
+        "color mode": {
+          "_value": "颜色模式",
+          "single": "单色",
+          "double": "双色"
+        },
+        "color": "颜色",
+        "color 1": "颜色 1",
+        "color 2": "颜色 2",
+        "glow": "辉光",
+        "glow radius": "辉光半径",
+        "glow intensity": "辉光强度",
+        "glitch color": "故障颜色",
+        "chromatic x": "水平色散",
+        "chromatic y": "垂直色散",
+        "glitch glow radius": "故障辉光半径",
+        "glitch glow intensity": "故障辉光强度",
+        "slice height": "切片高度",
+        "slice amount": "切片偏移",
+        "glitch strength": "故障强度",
+        "scanline strength": "扫描线强度",
+        "noise strength": "噪声强度"
+      }
+    },
+    "notification": {
+      "no_slowdown_disabled_water": "落水时已停用",
+      "no_slowdown_disabled_falling": "下落时已停用",
+      "no_slowdown_disabled_pearl": "丢末影珍珠时已停用",
+      "transaction_count_too_high": "缓存包过多，提前释放",
+      "scaffold_flying_warning": "你也是要飞了",
+      "scaffold_toggle_on_teleport": "传送时已关闭",
+      "serverbound_packet_flush_failed": "客户端数据包队列释放失败",
+      "clientbound_packet_flush_failed": "服务端数据包队列释放失败",
+      "key_friend_added": "已将 %s 添加为好友",
+      "key_friend_removed": "已将 %s 移出好友"
+    },
+    "via": {
+      "base": {
+        "cancel": "取消",
+        "refresh": "刷新",
+        "something_went_wrong": "出错了！请稍后重试",
+        "set_version": "设置版本",
+        "cancel_and_reset": "取消并重置",
+        "detecting_server_version": "检测服务器中…",
+        "target_version": "目标版本：%s",
+        "server_version": "服务器版本：%s",
+        "this_will_require_a_restart": "更改此设置需要重启游戏！"
+      },
+      "screen": {
+        "force_version": "强制使用版本"
+      },
+      "force_version": {
+        "title": "请选择要Ping/连接服务器的版本"
+      },
+      "java": {
+        "failed_to_verify_session": "ViaVersion无法验证 Java 会话"
+      },
+      "translation": {
+        "packet_error": "转译数据包时发生错误！请在日志中查看更多详细信息！"
+      }
+    }
+  }
+}
